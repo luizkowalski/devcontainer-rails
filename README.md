@@ -15,9 +15,9 @@ I mostly copied what was done [here](https://github.com/microsoft/vscode-dev-con
 
 ## What's in the box?
 
-- Ruby 4.0.1
-- PostgreSQL 18 (exposed locally on port 5433)
-- Valkey 8 (Redis-compatible, exposed locally on port 6379)
+- Ruby 4.0.10
+- PostgreSQL 19 (exposed locally on port 5433)
+- Valkey 9 (Redis-compatible, exposed locally on port 6379)
 - Node LTS
 - ZSH and Oh My Zsh
 - Mise version manager
