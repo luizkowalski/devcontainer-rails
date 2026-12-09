@@ -23,4 +23,4 @@ RUN groupadd -g 1001 vscode && \
 # Give vscode ownership of the gem/bundle dir so it can install gems
 RUN mkdir -p "$GEM_HOME" && chown -R vscode:vscode "$GEM_HOME"
 
-USER vscode
+USER 1001
