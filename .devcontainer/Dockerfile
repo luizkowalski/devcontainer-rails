@@ -9,7 +9,7 @@ RUN apt-get install curl ca-certificates git -y --no-install-recommends \
   && curl -fsSL https://www.postgresql.org/media/keys/ACCC4CF8.asc | gpg --dearmor -o /etc/apt/trusted.gpg.d/postgresql.gpg
 
 RUN apt-get update \
-  && apt-get install postgresql-client-18 sudo -y --no-install-recommends \
+  && apt-get install postgresql-client-19 sudo -y --no-install-recommends \
   && apt-get clean \
   && rm -rf /var/lib/apt/lists/*
 
