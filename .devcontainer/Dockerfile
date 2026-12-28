@@ -1,9 +1,9 @@
-FROM ruby:4.0.10-trixie
+FROM ruby:4.1.0-trixie
 
 ARG RAILS_DEVELOPMENT_HOSTS=".githubpreview.dev,.app.github.dev"
 ENV RAILS_DEVELOPMENT_HOSTS=${RAILS_DEVELOPMENT_HOSTS}
 
-# Installs postgresql-client-18
+# Installs postgresql-client-19
 RUN apt-get install curl ca-certificates git -y --no-install-recommends \
   && sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt trixie-pgdg main" > /etc/apt/sources.list.d/pgdg.list' \
   && curl -fsSL https://www.postgresql.org/media/keys/ACCC4CF8.asc | gpg --dearmor -o /etc/apt/trusted.gpg.d/postgresql.gpg
